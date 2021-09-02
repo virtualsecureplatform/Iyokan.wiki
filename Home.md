@@ -1,6 +1,6 @@
 # English Resources
 
-(None)
+- [README](https://github.com/virtualsecureplatform/Iyokan/blob/master/README.md)
 
 # Japanese Resources
 
