@@ -8,3 +8,7 @@
 
 - [テストの動作方法](https://github.com/virtualsecureplatform/Iyokan/wiki/%E3%83%86%E3%82%B9%E3%83%88)
 - [仕様TOMLファイルの書き方](https://github.com/virtualsecureplatform/Iyokan/wiki/%E4%BB%95%E6%A7%98TOML%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
+
+## その他
+
+- [seccamp 2021 L-IIIゼミ資料（Chisel + Iyokan入門）](https://pibvt.net/seccamp2021.html)
