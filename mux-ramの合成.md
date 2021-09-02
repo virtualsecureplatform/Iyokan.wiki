@@ -2,7 +2,7 @@ mux-ramはIyokan内部でも自動的に合成できるが、Yosysによって�
 
 合成したものはリンク時にIyokanバイナリにくっつける。C++側の[このあたり](https://github.com/virtualsecureplatform/Iyokan/blob/7ffd6866324db6f6872eb86996c977e091d2aa84/src/iyokan.hpp#L2465-L2514)やCMakeLists.txtの[このあたり](https://github.com/virtualsecureplatform/Iyokan/blob/7ffd6866324db6f6872eb86996c977e091d2aa84/src/CMakeLists.txt#L1-L19)を参考のこと。
 
-## How to add synthesized RAM
+## RAMの合成手法
 
 以下の手順は`yosys-json`をサポートしていなかったときの記述（`iyokanl1-json`を用いている）。
 `yosys-json`を用いる方法は別途作る必要がある。Iyokan-L1ではRAM用に特殊な処理をしていたので（`genRam`オプション）、それをIyokan側にポートしなければならない（はず）。
