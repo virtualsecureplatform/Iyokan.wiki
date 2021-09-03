@@ -26,6 +26,7 @@ Then compile it to net list in JSON with [Yosys](http://www.clifford.at/yosys/),
 and again compile it to DAG in JSON with
 [Iyokan-L1](https://github.com/virtualsecureplatform/Iyokan-L1).
 `test/test-div-8bit.json` is the one after all conversions.
+(FIXME: We don't have to use Iyokan-L1 here as of [d61d8e3](https://github.com/virtualsecureplatform/Iyokan/commit/d61d8e366be72a83758772ca0677a0a232975bf2).)
 
 Write a configuration file in TOML,
 which includes specification of inputs/outputs (`test/test-div-8bit.toml`):
