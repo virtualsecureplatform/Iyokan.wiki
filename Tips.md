@@ -21,3 +21,57 @@ $ build/bin/iyokan
 A subcommand is required
 Run with --help for more information.
 ```
+
+## Iyokan実行のための便利スクリプト
+
+仕様TOMLファイルと入力TOMLファイルを指定すると、パケット生成・暗号化・実行・復号・出力TOMLファイル生成をやってくれるようなシェルスクリプトを書いておくと便利である。
+例えば次のように書ける。
+
+```shell
+#!/bin/sh -xue
+
+if [ $# -ne 4 -a $# -ne 5 ]; then
+    echo "Usage: $0 BUILD-BIN-DIR TYPE BLUEPRINT-FILE INPUT-FILE [NCYCLES]" >&2
+    exit 1
+fi
+
+IYOKAN_BIN=$1
+TYPE=$2
+BLUEPRINT_FILE=$3
+INPUT_FILE=$4
+NCYCLES=${5:-"-1"}
+OPTIONS="--verbose --show-combinational-progress"
+IYOKAN="$IYOKAN_BIN/iyokan"
+IYOKAN_PACKET="$IYOKAN_BIN/iyokan-packet"
+
+case $TYPE in
+    plain )
+        ;;
+
+    tfhe )
+        OPTIONS="$OPTIONS"
+        ;;
+
+    cufhe )
+        OPTIONS="$OPTIONS --enable-gpu --num-gpu 1"
+        ;;
+esac
+
+$IYOKAN_PACKET toml2packet --in $INPUT_FILE --out _test_plain_req
+
+case $TYPE in
+    plain )
+        $IYOKAN plain --blueprint $BLUEPRINT_FILE -i _test_plain_req -o _test_plain_res -c $NCYCLES $OPTIONS
+        $IYOKAN_PACKET packet2toml --in _test_plain_res
+        ;;
+
+    tfhe | cufhe )
+        [ -f _test_sk ] || $IYOKAN_PACKET genkey --type tfhepp --out _test_sk
+        [ -f _test_bk ] || $IYOKAN_PACKET genbkey --in _test_sk --out _test_bk
+        $IYOKAN_PACKET enc --key _test_sk --in _test_plain_req --out _test_req
+        $IYOKAN tfhe --blueprint $BLUEPRINT_FILE -c $NCYCLES --bkey _test_bk -i _test_req -o _test_res $OPTIONS
+        $IYOKAN_PACKET dec --key _test_sk --in _test_res --out _test_plain_res
+        $IYOKAN_PACKET packet2toml --in _test_plain_res
+        ;;
+esac
+```
