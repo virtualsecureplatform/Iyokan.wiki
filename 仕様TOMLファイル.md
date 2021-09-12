@@ -1,13 +1,16 @@
 ### `[[file]]`: ファイル由来の回路
 
-現状Iyokan-L1から出力されたJSONファイルを読み込むことができる。
+Yosysから出力されたJSONファイルを読み込むことができる。
 
 ```toml
 [[file]]
-type = "iyokanl1-json"
-path = "/path/to/iyokan-l1's-output.json"
+type = "yosys-json"
+path = "/path/to/yosys-output.json"
 name = "回路の名前"
 ```
+
+以前はYosysの出力を[Iyokan-L1](https://github.com/virtualsecureplatform/Iyokan-L1)に通して得られるJSONファイルを読み込む必要があった。
+その場合はtypeに`"iyokanl1-json"`を指定する。現在はYosysの出力をそのまま読み込めるので、このtypeを使う積極的な理由は特に無い。
 
 ### `[[builtin]] type="rom"`: CMUX Memory ROM
 
