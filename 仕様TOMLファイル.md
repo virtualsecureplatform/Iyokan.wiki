@@ -103,10 +103,10 @@ Yosysでコンパイルした回路が使用される。
 `@finflag`は終了判定フラグ出力であり、例えば`core`の`io_finflag`に接続する場合
 
 ```toml
-"core/io_finflag" = "@finflag"
+"@finflag" = "core/io_finflag"
 ```
 
-と書く。
+と書く。plainモードの場合（かつサイクル数を指定していない場合）、`@finflag`が`true`になると自動的に処理を終了する。
 
 ユーザーから渡される入力の内不要なものは`TOGND`を使って捨てる。
 例えば`addr`という名前で16bit渡されるが上位7bitが不要な場合は、次のようになる（`test/test-ram-addr9bit.toml`）：
