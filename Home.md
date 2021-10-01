@@ -13,6 +13,7 @@
 - [回路をモジュール毎などで分割し、モジュール毎に実行する方法](https://github.com/virtualsecureplatform/Iyokan/wiki/%E5%9B%9E%E8%B7%AF%E3%82%92%E5%88%86%E5%89%B2%E3%81%97%E3%81%A6%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)
 - [実行状況の解析方法](https://github.com/virtualsecureplatform/Iyokan/wiki/%E5%AE%9F%E8%A1%8C%E6%99%82%E7%8A%B6%E6%B3%81%E3%81%AE%E8%A7%A3%E6%9E%90)
 - [Tips](https://github.com/virtualsecureplatform/Iyokan/wiki/Tips)
+- [故障かな？と思ったら（or Frequently Asked Questions）](https://github.com/virtualsecureplatform/Iyokan/wiki/%E6%95%85%E9%9A%9C%E3%81%8B%E3%81%AA%EF%BC%9F%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E3%82%89%EF%BC%88FAQ%EF%BC%89)
 
 ## その他
 
