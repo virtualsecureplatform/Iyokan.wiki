@@ -7,7 +7,7 @@
 
 ## Wiki
 
-- [Iyokanをビルドする（#IyokanBuildBattle）](https://github.com/virtualsecureplatform/Iyokan/wiki/Iyokan%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B%EF%BC%88%23IyokanBuildBattle%EF%BC%89)
+- [Iyokanをビルドする（#IyokanBuildBattle）](https://github.com/virtualsecureplatform/Iyokan/wiki/Iyokan%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)
 - [mux ramの合成手法](https://github.com/virtualsecureplatform/Iyokan/wiki/mux-ram%E3%81%AE%E5%90%88%E6%88%90)
 - [テストの動作方法](https://github.com/virtualsecureplatform/Iyokan/wiki/%E3%83%86%E3%82%B9%E3%83%88)
 - [仕様TOMLファイルの書き方](https://github.com/virtualsecureplatform/Iyokan/wiki/%E4%BB%95%E6%A7%98TOML%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
