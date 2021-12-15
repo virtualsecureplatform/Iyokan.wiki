@@ -16,7 +16,7 @@ GPUサポートを有効化する場合は、以下も必要。
 
 ```shell
 $ cmake \
-    -DIYOKAN_ENABLE_CUDA=On
+    -DIYOKAN_ENABLE_CUDA=On \
     -DCMAKE_CUDA_COMPILER=/usr/local/cuda-11.0/bin/nvcc \
     -DCMAKE_CUDA_HOST_COMPILER=/usr/bin/gcc-9 \
     -DCMAKE_C_COMPILER=gcc-10 \
