@@ -79,3 +79,7 @@ FIXME: [このパッチ](https://github.com/virtualsecureplatform/cuFHE/pull/22/
 ### CMakeがCUDAを見つけられない
 
 最新版のCMakeを使う。おそらく3.16以上が必須。
+
+### nvcc関連で`gcc-9: fatal error: cannot execute ‘cc1plus’`と言われてビルドが通らない
+
+g++-9 をインストールする。
