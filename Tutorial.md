@@ -100,7 +100,7 @@ $ iyokan-packet genkey --type tfhepp --out secret.key
 Next, encrypt the packet:
 
 ```
-$ iyokan-packet genbkey --in secret.key --out bootstrapping.key
+$ iyokan-packet genevalkey --in secret.key --out bootstrapping.key
 $ iyokan-packet enc --key secret.key --in request.plain.packet --out request.enc.packet
 ```
 
